@@ -34,7 +34,7 @@ If there is any question, please contact me at memochou1993@gmail.com. Thank you
 
 ## Changelog
 
-Detailed changes for each release are documented in the [release notes](https://github.com/memochou1993/gpt-ai-assistant/releases).
+Detailed changes for each release are documented in the [release notes](CHANGELOG.md).
 
 ## License
 
